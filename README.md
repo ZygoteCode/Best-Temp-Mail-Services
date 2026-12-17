@@ -121,6 +121,11 @@ Here's a detailed overview of the temporary email services provided:
 
 ### 25. [https://tempmail.email/](https://tempmail.email/)
 
+### 26. [TempMailr](https://tempmailr.com/)
+
+* **Description:** Free temporary email with an instant inbox and no sign-up. Messages are temporary and the inbox refreshes automatically. It also has a browser extension for Chrome and Edge.
+* **Key Features:** No registration, multiple domains, auto-refreshing inbox, browser extension ([source](https://github.com/zainkafeel/tempmailr-extension)).
+
 ## Top Recommended Temporary Email Services
 
 Based on features and usability, here are a few top recommendations:
